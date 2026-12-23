@@ -1,7 +1,7 @@
 # SkiaCustomThreadedBase
 This is a high-performance, thread-rendered FMX component skeleton   
    
-TSkiaCustomThreadedBase v1.0     
+TSkiaCustomThreadedBase v1.1     
      
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/SkiaCustomThreadedBase)    
       
@@ -39,6 +39,12 @@ Features
      
 
 Latest Changes:     
+
+ v 1.1
+
+### New Features  
+- **Dual FMX / VCL support** via compiler switch (`SKTREE_VCL` or `FRAMEWORK_VCL` selects `Vcl.Controls` / `Vcl.Skia`; defaults to FMX with `FMX.Types`, `FMX.Controls`, and `FMX.Skia`). Framework-only properties (`Opacity`, `HitTest`) are guarded under `SKVT_FMX`.
+- **Adaptive FPS throttling** (`AdaptiveFPS`, `ActiveTargetFPS`, `IdleTargetFPS`, `IdleTimeoutSec`, `NotifyActivity`, and `IdleMode`), automatically dropping the frame rate when idle and ramping back up immediately on activity.   
      
  v 1.0:      
    - Never had any problem in 9 months with that base at all so its time to get 1.0     
